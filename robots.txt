@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://movinartists.github.io/seis-nino/sitemap.xml
